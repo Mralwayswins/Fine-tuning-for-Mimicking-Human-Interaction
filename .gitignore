@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets & local runtime state
+.env
+*.log
+agent/status.json
+agent/chroma_db/
+agent/.hf_cache/
+
+# Datasets, audio corpora, and model weights (not versioned)
+data/
+rawdata/
+processed/
+outputs/
+results/
+*.csv
+*.jsonl
+*.gguf
+*.safetensors
+*.pth
+*.bin
+*.ogg
+*.wav
+*.zip

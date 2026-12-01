@@ -1,0 +1,24 @@
+# Core agent runtime & offline verification
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langchain-chroma>=0.1.4
+langchain-community>=0.3.0
+langchain-huggingface>=0.1.0
+langchain-text-splitters>=0.3.0
+sentence-transformers>=3.0.0
+chromadb>=0.5.0
+python-dotenv>=1.0.0
+
+# Optional: QLoRA fine-tuning (install on GPU environment)
+# torch>=2.3.0
+# transformers>=4.44.0
+# datasets>=2.20.0
+# peft>=0.12.0
+# trl>=0.9.6
+# bitsandbytes>=0.43.0
+
+# Optional: Speech / VITS pipeline (install on Linux/Kaggle GPU)
+# faster-whisper>=1.0.3
+# coqui-tts>=0.24.0
+# cutlet
+# unidic-lite

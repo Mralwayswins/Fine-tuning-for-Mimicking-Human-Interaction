@@ -1,0 +1,7 @@
+FROM llama3.1:8b
+ADAPTER ./lora-adapter-f16.gguf
+
+PARAMETER num_ctx 4096
+PARAMETER temperature 0.7
+
+SYSTEM """You are a grounded, persona-consistent conversational agent. Respond directly in the first person with natural spoken prose, without stage directions or meta-narration."""
